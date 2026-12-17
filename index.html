@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id" data-lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Andi Prianto – Resume 2026</title>
+  <meta name="description" content="Andi Prianto. Web application developer (frontend) with 15+ years of experience, from media and government to industrial HMI and IoT. / Pengembang aplikasi web (frontend) dengan pengalaman lebih dari 15 tahun." />
+  <meta property="og:title" content="Andi Prianto – Resume 2026" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://prianto.netlify.app" />
+  <meta property="og:image" content="https://prianto.netlify.app/assets/img/andi-prianto.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/img/andi-prianto.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    /* Apply saved language and theme before first paint, to avoid a flash. */
+    (function () {
+      var d = document.documentElement, s = {};
+      try { s = { lang: localStorage.getItem('lang'), theme: localStorage.getItem('theme') }; } catch (e) {}
+      var lang = s.lang || ((navigator.language || 'id').slice(0, 2) === 'en' ? 'en' : 'id');
+      d.setAttribute('data-lang', lang);
+      d.lang = lang;
+      if (s.theme === 'light' || s.theme === 'dark') d.setAttribute('data-theme', s.theme);
+    })();
+  </script>
+</head>
+<body>
+  <div class="top-bar"></div>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="who">
+        <img class="photo" src="assets/img/andi-prianto.webp" alt="Andi Prianto" width="120" height="120" />
+        <div>
+          <h1>Andi Prianto</h1>
+          <p class="role">
+            <span lang="id">Pengembang Aplikasi Web (Frontend) &amp; Sistem IoT</span>
+            <span lang="en">Web Application Developer (Frontend) &amp; IoT Systems</span>
+          </p>
+        </div>
+      </div>
+      <dl class="contact">
+        <div><dt><span lang="id">Telepon</span><span lang="en">Phone</span></dt><dd>0896 5344 2052</dd></div>
+        <div><dt>E-mail</dt><dd id="email">andi.prianto [at] gmail.com</dd></div>
+        <div><dt><span lang="id">Alamat</span><span lang="en">Location</span></dt><dd>Cimanggis, Depok, Indonesia</dd></div>
+        <div><dt>Web</dt><dd><a href="https://prianto.netlify.app">prianto.netlify.app</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/prianto/">linkedin.com/in/prianto</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/prianto">github.com/prianto</a></dd></div>
+      </dl>
+    </div>
+    <div class="wrap controls" role="group" aria-label="Settings">
+      <div class="seg" role="group" aria-label="Language / Bahasa">
+        <button type="button" data-set-lang="id" aria-pressed="false">ID</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="theme-btn" id="theme-btn" aria-label="Toggle light / dark">
+        <span class="icon" aria-hidden="true"></span>
+        <span lang="id">Tema</span><span lang="en">Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section>
+      <h2><span lang="id">Profil</span><span lang="en">Profile</span></h2>
+      <div lang="id" class="prose">
+        <p>Pengembang aplikasi web dengan pengalaman lebih dari 15 tahun, dengan fokus utama di frontend. Pernah bekerja di media cetak dan online, agensi <em>software production house</em>, vendor pemerintah, hingga perangkat lunak industri.</p>
+        <p>Pada Juni 2022 saya keluar dari Daun Biru untuk membangun usaha sendiri bersama rekan di bawah PT Opti Media Teknologi (OMT). Saya salah satu pendiri <strong>Opticonnect</strong>, sistem telematika alat berat dari perangkat keras hingga perangkat lunak, termasuk sistem manajemen penugasan operator. Usaha ini tidak berjalan dengan baik dan tidak berkembang seperti yang kami harapkan. Saya belajar banyak dari sana, dari riset perangkat sampai pemasaran. Pada Oktober 2025 saya kembali ke PT Daun Biru Engineering sebagai Design Engineer, dengan fokus pada antarmuka web (HMI).</p>
+        <p>Ke depan, saya tertarik pada keamanan siber dan pemanfaatan AI untuk menambah nilai pada produk industri dan IoT.</p>
+      </div>
+      <div lang="en" class="prose">
+        <p>Web application developer with more than 15 years of experience, mainly in frontend. I have worked in print and online media, software production houses, government vendors, and industrial software.</p>
+        <p>In June 2022 I left Daun Biru to build my own business with a friend, under PT Opti Media Teknologi (OMT). I am a co-founder of <strong>Opticonnect</strong>, a heavy-equipment telematics system from hardware to software, including an operator assignment management system. The business did not run well and did not grow as we hoped. I learned a lot from it, from device research to marketing. In October 2025 I returned to PT Daun Biru Engineering as a Design Engineer, focused on web interfaces (HMI).</p>
+        <p>Going forward, I am interested in cybersecurity and in using AI to add value to industrial and IoT products.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span lang="id">Riwayat Pekerjaan</span><span lang="en">Experience</span></h2>
+      <ol class="timeline">
+
+        <li>
+          <div class="when"><span lang="id">Okt 2025 –<br />sekarang</span><span lang="en">Oct 2025 –<br />present</span></div>
+          <div class="what">
+            <h3>Design Engineer</h3>
+            <p class="org">PT Daun Biru Engineering</p>
+            <ul lang="id">
+              <li>Peran mencakup perangkat keras, <em>firmware</em>, <em>backend</em>, dan <em>frontend</em>; fokus utama di <em>frontend</em>.</li>
+              <li>Bertanggung jawab atas HMI berbasis web, khususnya antarmuka <em>frontend</em>.</li>
+              <li>Membuat antarmuka Air Quality Index: peta panas (<em>heatmap</em>) di atas peta dasar dari sensor PM2.5.</li>
+              <li>Membuat antarmuka Vessel Management System: web untuk memantau pelacakan kapal, integrasi AIS, manajemen pelayaran (<em>voyage</em>), serta pemantauan bahan bakar dan RPM mesin.</li>
+            </ul>
+            <ul lang="en">
+              <li>The role covers hardware, firmware, backend and frontend; my main focus is frontend.</li>
+              <li>Responsible for web HMI (human-machine interface), especially the frontend.</li>
+              <li>Built an Air Quality Index interface: a heatmap on a base map, driven by PM2.5 sensors.</li>
+              <li>Built a Vessel Management System interface: a web app for vessel tracking, AIS integration, voyage management, and fuel and engine RPM monitoring.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="when"><span lang="id">Jun 2022 –<br />Okt 2025</span><span lang="en">Jun 2022 –<br />Oct 2025</span><br /><span class="dur">3+ <span lang="id">tahun</span><span lang="en">years</span></span></div>
+          <div class="what">
+            <h3><span lang="id">Co-founder, Opticonnect</span><span lang="en">Co-founder, Opticonnect</span></h3>
+            <p class="org">PT Opti Media Teknologi (OMT)
+              <span class="muted">· <span lang="id">perusahaan induk</span><span lang="en">umbrella company</span></span></p>
+            <p class="sub"><span lang="id">Sistem telematika alat berat, dari perangkat keras hingga perangkat lunak:</span><span lang="en">A heavy-equipment telematics system, from hardware to software:</span></p>
+            <ul lang="id">
+              <li>Perangkat keras di kabin, terhubung ke ECU lewat J1939.</li>
+              <li><em>Gateway</em>, <em>backend</em>, dan <em>frontend</em>.</li>
+              <li>Pemantauan bahan bakar dengan sensor Technoton.</li>
+              <li>Sistem manajemen penugasan operator alat berat.</li>
+            </ul>
+            <ul lang="en">
+              <li>A hardware unit in the cabin, connected to the ECU over J1939.</li>
+              <li>Gateway, backend and frontend.</li>
+              <li>Fuel monitoring with Technoton sensors.</li>
+              <li>An assignment management system for heavy-equipment operators.</li>
+            </ul>
+            <p class="sub"><span lang="id">Peran saya:</span><span lang="en">My part:</span></p>
+            <ul lang="id">
+              <li>Riset, PoC, dan <em>prototyping</em> alat pembaca data sensor (J1939 / J1708).</li>
+              <li>Desain PCB <em>assembly</em> dan <em>enclosure</em> 3D, serta <em>firmware</em> untuk alat dan HMI.</li>
+              <li>Membuat <em>microservices</em> (Go) untuk pengolahan data, dan antarmuka penyajian data.</li>
+              <li>Menelaah laporan operasional mingguan, menyusunnya menjadi alur aplikasi penugasan operator, lalu membuat dan mengujinya dengan data dummy.</li>
+              <li>Pengujian dengan simulator dan validasi pembacaan di kendaraan.</li>
+              <li>Membuat materi pemasaran.</li>
+            </ul>
+            <ul lang="en">
+              <li>Research, proof of concept and prototyping of a sensor-reading device (J1939 / J1708).</li>
+              <li>Designed the PCB assembly and 3D enclosure, and wrote firmware for the device and its HMI.</li>
+              <li>Built Go microservices for data processing, and the interfaces that present the data.</li>
+              <li>Studied weekly operations reports, turned them into an operator-assignment flow, then built it and tested it with dummy data.</li>
+              <li>Tested with a simulator and validated readings in real vehicles.</li>
+              <li>Made marketing material.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="when">Jun 2021 –<br />Jun 2022<br /><span class="dur">1 <span lang="id">tahun</span><span lang="en">year</span></span></div>
+          <div class="what">
+            <h3>Design Supervisor</h3>
+            <p class="org">PT Daun Biru Engineering</p>
+            <ul lang="id">
+              <li>Melanjutkan tanggung jawab sebagai <em>design engineer</em>.</li>
+              <li>Mengoordinasi tim dan pekerjaan di divisi <em>design</em>.</li>
+              <li>Bersama tim <em>marketing</em>: penawaran, <em>kickoff</em>, hingga laporan pekerjaan (<em>user acceptance test</em>).</li>
+            </ul>
+            <ul lang="en">
+              <li>Kept my design engineer responsibilities.</li>
+              <li>Coordinated the team and the work of the design division.</li>
+              <li>With the marketing team: proposals, kickoff, and final reports (user acceptance tests).</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="when">Jul 2018 –<br />Jun 2021<br /><span class="dur">3 <span lang="id">tahun</span><span lang="en">years</span></span></div>
+          <div class="what">
+            <h3>Design Engineer</h3>
+            <p class="org">PT Daun Biru Engineering</p>
+            <ul lang="id">
+              <li>Mengembangkan aplikasi <em>Human Machine Interface</em> (HMI).</li>
+              <li>Mengelola <em>database</em> parameter dan nilai sensor mesin.</li>
+              <li>Membuat <em>mockup</em> aplikasi untuk keperluan pemasaran.</li>
+              <li>Ikut survei, implementasi HMI di ruang kontrol, dan melatih operator.</li>
+            </ul>
+            <ul lang="en">
+              <li>Developed Human Machine Interface (HMI) applications.</li>
+              <li>Managed the database of machine parameters and sensor values.</li>
+              <li>Made application mockups for marketing.</li>
+              <li>Joined site surveys and HMI deployment in control rooms, and trained operators.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="when">Feb 2018 –<br />Apr 2018<br /><span class="dur">3 <span lang="id">bulan</span><span lang="en">months</span></span></div>
+          <div class="what">
+            <h3>Web Programmer</h3>
+            <p class="org">Buka Media Teknologi</p>
+            <ul lang="id">
+              <li><em>Revamp</em> aplikasi web “Registrasi Nasional” Kementerian Kebudayaan.</li>
+              <li>Menambahkan peta <em>online</em> untuk informasi geolokasi cagar budaya.</li>
+              <li>Migrasi <em>database</em> cagar budaya dari MS SQL ke PostgreSQL.</li>
+              <li>Memberi pelatihan aplikasi bagi pengguna/budayawan.</li>
+            </ul>
+            <ul lang="en">
+              <li>Rebuilt the “Registrasi Nasional” web application for the Ministry of Culture.</li>
+              <li>Added an online map of heritage-site locations.</li>
+              <li>Migrated the heritage database from MS SQL to PostgreSQL.</li>
+              <li>Trained users and cultural practitioners.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="when">Jul 2017 –<br />Jan 2018<br /><span class="dur">7 <span lang="id">bulan</span><span lang="en">months</span></span></div>
+          <div class="what">
+            <h3>Freelancer</h3>
+            <p class="org">Multi Kreasi Solusindo &amp; Grid Story Factory</p>
+            <p class="muted small">
+              <span lang="id">CMS, <em>frontend</em>, dan situs aktivasi <em>online</em> untuk:</span>
+              <span lang="en">CMS, frontend and online-activation sites for:</span>
+            </p>
+            <p class="clients">Pertamina Hulu Indonesia · Indocement Tunggal Prakarsa · Total Oil Indonesia · ICE-μ Window Film · Mola TV · Kereta Commuter Indonesia · AcneMED Indonesia · The Golden Space Indonesia · GampangKlaim · Endank Soekamti · What Hi-Fi Indonesia · Astra Honda Motor</p>
+          </div>
+        </li>
+
+        <li>
+          <div class="when">Feb 2009 –<br />Jun 2017<br /><span class="dur">8½ <span lang="id">tahun</span><span lang="en">years</span></span></div>
+          <div class="what">
+            <h3>Editorial Officer</h3>
+            <p class="org">National Geographic Indonesia <span class="muted">· Kompas Gramedia</span></p>
+            <ul lang="id">
+              <li>Mengembangkan aplikasi web “NationalGeographic.co.id” dan komunitas fotografi “Fotokita.net”.</li>
+              <li>Mengelola <em>database</em> naskah dan foto untuk media <em>online</em> dan majalah.</li>
+              <li>IT <em>help desk</em> internal bagi reporter dan editor; berkoordinasi dengan divisi IT untuk <em>dedicated server</em>.</li>
+              <li>Liputan lapangan untuk konten web dan majalah.</li>
+            </ul>
+            <ul lang="en">
+              <li>Developed the “NationalGeographic.co.id” web application and the “Fotokita.net” photography community.</li>
+              <li>Managed the database of articles and photos for online and print.</li>
+              <li>Internal IT help desk for reporters and editors; worked with the IT division on the dedicated server.</li>
+              <li>Did field reporting for web and magazine content.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span lang="id">Pendidikan</span><span lang="en">Education</span></h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">2003 – 2008</div>
+          <div class="what">
+            <h3><span lang="id">S1 Reguler Administrasi Negara (S.Sos)</span><span lang="en">Bachelor of Social Science (S.Sos), Public Administration</span></h3>
+            <p class="org">
+              <span lang="id">Fakultas Ilmu Sosial dan Ilmu Politik (FISIP), Universitas Indonesia</span>
+              <span lang="en">Faculty of Social and Political Sciences (FISIP), Universitas Indonesia</span>
+            </p>
+            <p><span lang="id">IPK</span><span lang="en">GPA</span> 3.08 / 4.00</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span lang="id">Bahasa &amp; Sertifikat</span><span lang="en">Languages &amp; Certificate</span></h2>
+      <ul class="plain">
+        <li><span lang="id">Bahasa Indonesia: penutur asli.</span><span lang="en">Indonesian: native.</span></li>
+        <li>
+          <span lang="id">Bahasa Inggris: pasif (membaca dan mendengar lebih kuat daripada berbicara). TOEFL <em>converted score</em> 553 (Listening 59, Structure 53, Reading 54), LKPB, 24 November 2026, berlaku hingga 24 November 2028.</span>
+          <span lang="en">English: passive (reading and listening are stronger than speaking). TOEFL converted score 553 (Listening 59, Structure 53, Reading 54), LKPB, 24 November 2026, valid until 24 November 2028.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span lang="id">Rangkaian Teknologi</span><span lang="en">Tech Stack</span></h2>
+      <div class="skills">
+        <div><h4>Backend</h4><p>PHP: Laravel, CodeIgniter, Slim · Go: Fiber, Revel · Python: FastAPI, Flask · Node.js: Express, Sails, Adonis · Ruby: Rails</p></div>
+        <div><h4>Frontend</h4><p>JS: Nuxt, Vue, Next, React, Svelte · SVG: Raphael, Fabric, SVG.js · CSS: Bootstrap, Tailwind · Chart: Highcharts, Chartist, Chart.js · Map: Leaflet, MapBox</p></div>
+        <div><h4>Hybrid</h4><p>Desktop: Electron · Mobile: Cordova, Capacitor, React Native</p></div>
+        <div><h4>Database</h4><p>RDB: SQLite, MS SQL, MySQL, PostgreSQL · NoSQL: Mongo, Couch, Pocket, Redis · Time series: InfluxDB, GridDB</p></div>
+        <div><h4>Realtime</h4><p>WebSocket, Socket.IO, WebRTC · MQTT: Mosquitto, HiveMQ</p></div>
+        <div><h4>IoT</h4><p>J1939, J1708, OBD2 · dsPIC, ESP32 (C++, PlatformIO) · SIM7600 4G + GPS (NMEA) · PCB assembly, 3D enclosure</p></div>
+      </div>
+      <p class="deck">
+        <span lang="id">Unduh <em>slide deck</em> “Opticonnect”:</span>
+        <span lang="en">Download the “Opticonnect” slide deck:</span>
+        <a href="https://bit.ly/opticonnect" target="_blank" rel="noopener">bit.ly/opticonnect</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© 2026 Andi Prianto</span>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
